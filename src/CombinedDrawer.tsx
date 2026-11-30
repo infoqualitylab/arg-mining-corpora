@@ -1,4 +1,3 @@
-import { useTheme } from "@mui/material/styles";
 import {
   Drawer,
   Box,
@@ -9,13 +8,11 @@ import {
   Typography,
   Link,
 } from "@mui/material";
-import { PieChart, Pie, Cell, Tooltip, ResponsiveContainer } from "recharts";
 import ReleaseLineageGraph from "./ReleaseLineageGraph";
 import type { AnnotationEntry, ReleaseRow } from "./App";
-import { getTaskColor, formatAgreement } from "./utils";
+import { getTaskColor } from "./utils";
 
 function CombinedDrawer({ open, onClose, row, rows, setRow }: any) {
-  const theme = useTheme();
   if (!row) return null;
 
   return (
@@ -97,17 +94,6 @@ function CombinedDrawer({ open, onClose, row, rows, setRow }: any) {
           <Stack spacing={3}>
             {row.annotation_entries.map(
               (entry: AnnotationEntry, idx: number) => {
-                const pieData = [
-                  { name: "Annotated", value: entry.subset },
-                  {
-                    name: "Remaining",
-                    value: Math.max(
-                      row.dataset_document_count - entry.subset,
-                      0
-                    ),
-                  },
-                ];
-
                 return (
                   <Card key={idx} variant="outlined" sx={{ p: 2 }}>
                     <Typography fontWeight={700}>
@@ -137,35 +123,6 @@ function CombinedDrawer({ open, onClose, row, rows, setRow }: any) {
                         />
                       ))}
                     </Stack>
-
-                    <Typography variant="body2" mb={2}>
-                      Agreement ({entry.agreement_type}):{" "}
-                      {formatAgreement(entry.agreement)}
-                    </Typography>
-
-                    <Box sx={{ width: "100%", height: 200 }}>
-                    <Typography variant="body2" mb={1}>
-                      Annotated Subset: {entry.subset} /{" "}
-                      {row.dataset_document_count}
-                    </Typography>
-                      <ResponsiveContainer>
-                        <PieChart>
-                          <Pie data={pieData} dataKey="value" outerRadius={70}>
-                            {pieData.map((_, i) => (
-                              <Cell
-                                key={i}
-                                fill={
-                                  i === 0
-                                    ? theme.palette.primary.main
-                                    : theme.palette.grey[500]
-                                }
-                              />
-                            ))}
-                          </Pie>
-                          <Tooltip />
-                        </PieChart>
-                      </ResponsiveContainer>
-                    </Box>
                   </Card>
                 );
               }
