@@ -1,14 +1,3 @@
-function formatAgreement(agreement: any) {
-  if (!agreement) return "N/A";
-  if (typeof agreement === "number") return agreement;
-  if (Array.isArray(agreement)) return `${agreement[0]} - ${agreement[1]}`;
-  if (typeof agreement === "object") {
-    return Object.entries(agreement)
-    .map(([k, v]) => `${k}: ${v}`)
-    .join(" | ");
-  }
-  return agreement;
-}
 
 const TASK_COLOR_MAP: Record<string, string> = {
   "Argument Component Segmentation": "#3b82f6",
@@ -30,4 +19,4 @@ function getTaskColor(task: string) {
   return TASK_COLOR_MAP[task] || "#64748b";
 }
 
-export { formatAgreement, getTaskColor, TASK_COLOR_MAP };
+export { getTaskColor, TASK_COLOR_MAP };

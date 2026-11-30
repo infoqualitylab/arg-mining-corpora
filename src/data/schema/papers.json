@@ -60,10 +60,10 @@
                   "type": "string"
                 },
                 "annotation_task": {
-                  "$comment": "Array of annotation tasks performed on the corpora",
+                  "$comment": "Array of tasks supported",
                   "type": "array",
                   "items": {
-                    "$comment": "Type of annotation task performed, Argument Component Segmentation (ACS), Argument Component Type Classification (ACTC), Claim Evidence Extraction (CE), Claim Evidence Pair Extraction (CEPE), Aspect-Based Argument Mining (ABAM), Context-Dependent Claim Detection (CDCD), Context-Dependent Evidence Detection (CDED), Claim Extraction with Stance Classification (CESC), Argumentative Relation Identification (ARI), Argumentative Relation Type Classification (ARTC), ? (ACRE), and Other for anything else",
+                    "$comment": "Type of task supported by dataset, Argument Component Segmentation (ACS), Argument Component Type Classification (ACTC), Claim Evidence Extraction (CE), Claim Evidence Pair Extraction (CEPE), Aspect-Based Argument Mining (ABAM), Context-Dependent Claim Detection (CDCD), Context-Dependent Evidence Detection (CDED), Claim Extraction with Stance Classification (CESC), Argumentative Relation Identification (ARI), Argumentative Relation Type Classification (ARTC), ? (ACRE), and Other for anything else",
                     "type": "string",
                     "enum": [
                       "Argument Component Segmentation",
@@ -79,50 +79,6 @@
                       "None"
                     ]
                   }
-                },
-                "annotator_type": {
-                  "$comment": "Type of annotators involved in the annotation task, Author (the authors of the paper), Expert (domain experts), Student (students, e.g. undergraduates), Crowd (crowdsourced workers, e.g. from MTurk or Prolific), Other (anything else)",
-                  "type": "string"
-                },
-                "agreement_type": {
-                  "$comment": "Type of inter-annotator agreement measure used, Cohen's Kappa, Fleiss' Kappa, Krippendorff's Alpha, Percent Agreement, Other (anything else)",
-                  "type": "string"
-                },
-                "agreement_score": {
-                  "$comment": "Inter-annotator agreement score, percentages should be represented as a decimal. If a non-exact value is reported, specify in the deviant_agreement_type field how to interpret this value, you can then either report a range, or a ? for missing values, or a single value for averages. Optionally, if multiple scores are reported for different labels you can report them as an object, with the label names as keys and the scores as values.",
-                  "oneOf": [
-                    {
-                      "type": "number",
-                      "minimum": -1,
-                      "maximum": 1
-                    },
-                    {
-                      "type": "array",
-                      "items": {
-                        "type": "number",
-                        "minimum": -1,
-                        "maximum": 1
-                      },
-                      "minItems": 2,
-                      "maxItems": 2
-                    },
-                    {
-                      "type": "string",
-                      "enum": [
-                        "Not reported",
-                        "None"
-                      ]
-                    },
-                    {
-                      "type": "object",
-                      "additionalProperties": {
-                        "type": "number",
-                        "minimum": -1,
-                        "maximum": 1
-                      },
-                      "minProperties": 1
-                    }
-                  ]
                 },
                 "accessibility": {
                   "$comment": "Accessibility of the annotated data, Free (freely available online), Upon Request (available from authors upon request), Paid (available for a fee), Unavailable (not available)",
@@ -142,28 +98,13 @@
                 "release_name": {
                   "$comment": "Name given to corpus by authors. If not specified then the corpus name will be inferred from dataset_id.",
                   "type": "string"
-                },
-                "subset": {
-                  "$comment": "Subset of main corpus annotated in this task",
-                  "oneOf": [
-                    {
-                      "type": "number"
-                    },
-                    {
-                      "type": "string"
-                    }
-                  ]
                 }
               },
               "required": [
                 "dataset_id",
                 "annotation_task",
-                "annotator_type",
-                "agreement_type",
-                "agreement_score",
                 "accessibility",
-                "release_name",
-                "subset"
+                "release_name"
               ],
               "additionalProperties": false
             }

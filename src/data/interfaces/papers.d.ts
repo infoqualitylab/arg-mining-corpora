@@ -32,19 +32,9 @@ export interface Papers {
         | "Other"
         | "None"
       )[];
-      annotator_type: string;
-      agreement_type: string;
-      agreement_score:
-        | number
-        | [number, number]
-        | ("Not reported" | "None")
-        | {
-            [k: string]: number;
-          };
       accessibility: "Free" | "Upon Request" | "Paid" | "Unavailable";
       release_link?: string;
       release_name: string;
-      subset: number | string;
     }[];
   }[];
 }

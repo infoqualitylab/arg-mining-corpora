@@ -20,25 +20,17 @@
           "annotation_task": [
             "None"
           ],
-          "annotator_type": "Unannotated",
-          "agreement_type": "None",
-          "agreement_score": "None",
           "accessibility": "Free",
           "release_link": "https://github.com/HITSZ-HLT/AEG",
-          "release_name": "PARENT",
-          "subset": 11282
+          "release_name": "PARENT"
         },
         {
           "dataset_id": "arg_essay",
           "annotation_task": [
             "Maximal Argument Quality Assessment"
           ],
-          "annotator_type": "3 unspecified annotators",
-          "agreement_type": "Not reported",
-          "agreement_score": "Not reported",
           "accessibility": "Unavailable",
-          "release_name": "PARENT",
-          "subset": 50
+          "release_name": "PARENT"
         }
       ]
     },
@@ -57,35 +49,12 @@
           "dataset_id": "aae_v1",
           "annotation_task": [
             "Argument Component Segmentation",
-            "Argument Component Type Classification"
-          ],
-          "annotator_type": "3 non-expert annotators",
-          "agreement_type": "Krippendorff's αU",
-          "agreement_score": {
-            "Major Claim": 0.7726,
-            "Claim": 0.6033,
-            "Premise": 0.7594
-          },
-          "accessibility": "Free",
-          "release_link": "https://tudatalib.ulb.tu-darmstadt.de/items/a52f7fef-4388-420c-91f0-ac03dac26bbb",
-          "release_name": "PARENT",
-          "subset": 90
-        },
-        {
-          "dataset_id": "aae_v1",
-          "annotation_task": [
+            "Argument Component Type Classification",
             "Argument Relation Type Classification"
           ],
-          "annotator_type": "3 non-expert annotators",
-          "agreement_type": "Krippendorff's α",
-          "agreement_score": {
-            "Support": 0.812,
-            "Attack": 0.8066
-          },
           "accessibility": "Free",
           "release_link": "https://tudatalib.ulb.tu-darmstadt.de/items/a52f7fef-4388-420c-91f0-ac03dac26bbb",
-          "release_name": "PARENT",
-          "subset": 90
+          "release_name": "PARENT"
         }
       ]
     },
@@ -107,12 +76,8 @@
           "annotation_task": [
             "Argument Type Identification"
           ],
-          "annotator_type": "9 graduate students with no specific background in linguistics or argumentation",
-          "agreement_type": "Fleiss' κ",
-          "agreement_score": 0.1,
           "accessibility": "Unavailable",
-          "release_name": "AMT annotated essays",
-          "subset": 30
+          "release_name": "AMT annotated essays"
         }
       ]
     },
@@ -132,36 +97,13 @@
           "dataset_id": "aae_v2",
           "annotation_task": [
             "Argument Component Segmentation",
-            "Argument Component Type Classification"
-          ],
-          "annotator_type": "3, 1 of which was an expert",
-          "agreement_type": "Krippendorff's αU",
-          "agreement_score": {
-            "Major Claim": 0.81,
-            "Claim": 0.584,
-            "Premise": 0.824
-          },
-          "accessibility": "Free",
-          "release_link": "https://tudatalib.ulb.tu-darmstadt.de/items/9177c48c-8bd5-4881-9cb4-0632b5941464",
-          "release_name": "PARENT",
-          "subset": 402
-        },
-        {
-          "dataset_id": "aae_v2",
-          "annotation_task": [
+            "Argument Component Type Classification",
             "Argument Relation Identification",
             "Argument Relation Type Classification"
           ],
-          "annotator_type": "3, 1 of which was an expert",
-          "agreement_type": "Fleiss' κ",
-          "agreement_score": {
-            "Support": 0.708,
-            "Attack": 0.737
-          },
           "accessibility": "Free",
           "release_link": "https://tudatalib.ulb.tu-darmstadt.de/items/9177c48c-8bd5-4881-9cb4-0632b5941464",
-          "release_name": "PARENT",
-          "subset": 402
+          "release_name": "PARENT"
         }
       ]
     },
@@ -182,13 +124,9 @@
           "annotation_task": [
             "Other"
           ],
-          "annotator_type": "3 unspecified annotators",
-          "agreement_type": "Krippendorff's α",
-          "agreement_score": 0.787,
           "accessibility": "Free",
           "release_link": "https://tudatalib.ulb.tu-darmstadt.de/items/ecb6f8cf-0bf3-4843-b299-8c1d9819cee9",
-          "release_name": "Opposing Arguments in Persuasive Essays",
-          "subset": 402
+          "release_name": "Opposing Arguments in Persuasive Essays"
         }
       ]
     },
@@ -209,13 +147,9 @@
           "annotation_task": [
             "Minimal Argument Quality Assessment"
           ],
-          "annotator_type": "3 non-native speakers with excellent English proficiency",
-          "agreement_type": "Fleiss' κ",
-          "agreement_score": 0.7672,
           "accessibility": "Free",
           "release_link": "https://tudatalib.ulb.tu-darmstadt.de/items/5d6a075e-697d-4f82-977f-b2cb16aa8542",
-          "release_name": "Insufficiently Supported Arguments in Argumentative Essays",
-          "subset": 402
+          "release_name": "Insufficiently Supported Arguments in Argumentative Essays"
         }
       ]
     },
@@ -237,37 +171,9 @@
           "annotation_task": [
             "Argument Component Type Classification"
           ],
-          "annotator_type": "3 experts",
-          "agreement_type": "Krippendorff's α",
-          "agreement_score": {
-            "Policy": 0.78,
-            "Value": 0.52,
-            "Fact": 0.34,
-            "Overall": 0.52
-          },
           "accessibility": "Free",
           "release_link": "https://github.com/discourse-lab/arg-essays-semantic-types",
-          "release_name": "Semantic Argument Types in Persuasive Essays",
-          "subset": 402
-        },
-        {
-          "dataset_id": "aae_v2",
-          "annotation_task": [
-            "Argument Component Type Classification"
-          ],
-          "annotator_type": "3 experts",
-          "agreement_type": "Krippendorff's α",
-          "agreement_score": {
-            "Statistics": 0.16,
-            "Hypothetical-Instance": 0.7,
-            "Real-Example": 0.58,
-            "Common-Ground": 0.42,
-            "Overall": 0.53
-          },
-          "accessibility": "Free",
-          "release_link": "https://github.com/discourse-lab/arg-essays-semantic-types",
-          "release_name": "Semantic Argument Types in Persuasive Essays",
-          "subset": 402
+          "release_name": "Semantic Argument Types in Persuasive Essays"
         }
       ]
     },
@@ -287,32 +193,12 @@
         {
           "dataset_id": "aae_v2",
           "annotation_task": [
-            "Maximal Argument Quality Assessment"
-          ],
-          "annotator_type": "3 English speakers who were experts in argument mining",
-          "agreement_type": "Fleiss' κ",
-          "agreement_score": {
-            "Cogency": 0.86,
-            "Reasonableness Counterargument": 0.78,
-            "Reasonableness Rebuttal": 0.84
-          },
-          "accessibility": "Free",
-          "release_link": "https://aclanthology.org/2022.findings-emnlp.306/",
-          "release_name": "Quality and strategy annotated essays",
-          "subset": 402
-        },
-        {
-          "dataset_id": "aae_v2",
-          "annotation_task": [
+            "Maximal Argument Quality Assessment",
             "Argument Type Identification"
           ],
-          "annotator_type": "3 English speakers who were experts in argument mining",
-          "agreement_type": "Fleiss' κ",
-          "agreement_score": 0.85,
           "accessibility": "Free",
           "release_link": "https://aclanthology.org/2022.findings-emnlp.306/",
-          "release_name": "Quality and strategy annotated essays",
-          "subset": 402
+          "release_name": "Quality and strategy annotated essays"
         }
       ]
     },
@@ -333,13 +219,9 @@
           "annotation_task": [
             "Claim Extraction with Stance Classification"
           ],
-          "annotator_type": "3 crowd workers per topic-comment pair",
-          "agreement_type": "Krippendorff's α",
-          "agreement_score": 0.427,
           "accessibility": "Free",
           "release_link": "https://github.com/emilyallaway/zero-shot-stance",
-          "release_name": "VAST",
-          "subset": 3365
+          "release_name": "VAST"
         }
       ]
     },
@@ -361,13 +243,9 @@
             "Argument Relation Identification",
             "Argument Relation Type Classification"
           ],
-          "annotator_type": "3 unspecified annotators",
-          "agreement_type": "Fleiss' κ",
-          "agreement_score": 0.83,
           "accessibility": "Free",
           "release_link": "https://angcl.ling.uni-potsdam.de/resources/argmicro.html",
-          "release_name": "PARENT",
-          "subset": 112
+          "release_name": "PARENT"
         }
       ]
     },
@@ -391,13 +269,9 @@
           "annotation_task": [
             "Argument Type Identification"
           ],
-          "annotator_type": "6 annotators, including 4 students with a background in linguistics and argumentation, and 2 PhD students with a background in natural language processing",
-          "agreement_type": "Fleiss' κ",
-          "agreement_score": 0.296,
           "accessibility": "Free",
           "release_link": "https://angcl.ling.uni-potsdam.de/resources/argmicro.html",
-          "release_name": "AMT annotated microtexts",
-          "subset": 112
+          "release_name": "AMT annotated microtexts"
         }
       ]
     },
@@ -422,13 +296,9 @@
             "Argument Relation Identification",
             "Argument Relation Type Classification"
           ],
-          "annotator_type": "2 annotators, one who was a co-author of the work",
-          "agreement_type": "Not reported",
-          "agreement_score": "Not reported",
           "accessibility": "Free",
           "release_link": "https://angcl.ling.uni-potsdam.de/resources/argmicro.html",
-          "release_name": "PARENT",
-          "subset": 171
+          "release_name": "PARENT"
         }
       ]
     },
@@ -448,57 +318,12 @@
         {
           "dataset_id": "claimrev_v1",
           "annotation_task": [
-            "None"
-          ],
-          "annotator_type": "Unannotated",
-          "agreement_type": "None",
-          "agreement_score": "None",
-          "accessibility": "Upon Request",
-          "release_link": "https://github.com/GabriellaSky/claimrev",
-          "release_name": "PARENT",
-          "subset": 124312
-        },
-        {
-          "dataset_id": "claimrev_v1",
-          "annotation_task": [
-            "Maximal Argument Quality Assessment"
-          ],
-          "annotator_type": "2 authors of the paper (experts)",
-          "agreement_type": "Cohen's κ",
-          "agreement_score": 0.75,
-          "accessibility": "Upon Request",
-          "release_link": "https://github.com/GabriellaSky/claimrev",
-          "release_name": "PARENT",
-          "subset": 315
-        },
-        {
-          "dataset_id": "claimrev_v1",
-          "annotation_task": [
+            "Maximal Argument Quality Assessment",
             "Other"
           ],
-          "annotator_type": "2 authors of the paper (experts)",
-          "agreement_type": "Cohen's κ",
-          "agreement_score": {
-            "Annotator agreement": 0.84,
-            "Agreement with original labels": 0.82
-          },
           "accessibility": "Upon Request",
           "release_link": "https://github.com/GabriellaSky/claimrev",
-          "release_name": "PARENT",
-          "subset": 440
-        },
-        {
-          "dataset_id": "claimrev_v1",
-          "annotation_task": [
-            "Maximal Argument Quality Assessment"
-          ],
-          "annotator_type": "1 author of the paper (expert)",
-          "agreement_type": "None",
-          "agreement_score": "None",
-          "accessibility": "Upon Request",
-          "release_link": "https://github.com/GabriellaSky/claimrev",
-          "release_name": "PARENT",
-          "subset": 315
+          "release_name": "PARENT"
         }
       ]
     },
@@ -518,15 +343,11 @@
         {
           "dataset_id": "claimrev_v2",
           "annotation_task": [
-            "None"
+            "Other"
           ],
-          "annotator_type": "Unannotated",
-          "agreement_type": "None",
-          "agreement_score": "None",
           "accessibility": "Free",
           "release_link": "https://github.com/GabriellaSky/claim_optimization",
-          "release_name": "PARENT",
-          "subset": 198089
+          "release_name": "PARENT"
         }
       ]
     },
@@ -544,29 +365,13 @@
         {
           "dataset_id": "cornell_erulemaking",
           "annotation_task": [
-            "Argument Component Type Classification"
-          ],
-          "annotator_type": "2 unspecified annotators",
-          "agreement_type": "Krippendorff's α",
-          "agreement_score": 0.648,
-          "accessibility": "Free",
-          "release_link": "https://huggingface.co/datasets/DFKI-SLT/cdcp",
-          "release_name": "PARENT",
-          "subset": 731
-        },
-        {
-          "dataset_id": "cornell_erulemaking",
-          "annotation_task": [
+            "Argument Component Type Classification",
             "Argument Relation Identification",
             "Argument Relation Type Classification"
           ],
-          "annotator_type": "2 unspecified annotators",
-          "agreement_type": "Krippendorff's α",
-          "agreement_score": 0.441,
           "accessibility": "Free",
           "release_link": "https://huggingface.co/datasets/DFKI-SLT/cdcp",
-          "release_name": "PARENT",
-          "subset": 731
+          "release_name": "PARENT"
         }
       ]
     },
@@ -586,35 +391,13 @@
         {
           "dataset_id": "dr_inventor",
           "annotation_task": [
-            "Argument Component Type Classification"
-          ],
-          "annotator_type": "1 expert and 3 non-expert annotators",
-          "agreement_type": "F1",
-          "agreement_score": {
-            "Approximate 5th iteration weak": 0.75,
-            "Approximate 5th iteration strict": 0.6
-          },
-          "accessibility": "Free",
-          "release_link": "http://data.dws.informatik.uni-mannheim.de/sci-arg/compiled_corpus.zip",
-          "release_name": "SciArg",
-          "subset": 40
-        },
-        {
-          "dataset_id": "dr_inventor",
-          "annotation_task": [
+            "Argument Component Type Classification",
             "Argument Relation Identification",
             "Argument Relation Type Classification"
           ],
-          "annotator_type": "1 expert and 3 non-expert annotators",
-          "agreement_type": "F1",
-          "agreement_score": {
-            "Approximate 5th iteration weak": 0.45,
-            "Approximate 5th iteration strict": 0.35
-          },
           "accessibility": "Free",
           "release_link": "http://data.dws.informatik.uni-mannheim.de/sci-arg/compiled_corpus.zip",
-          "release_name": "SciArg",
-          "subset": 40
+          "release_name": "SciArg"
         }
       ]
     },
@@ -636,13 +419,9 @@
           "annotation_task": [
             "Argument Type Identification"
           ],
-          "annotator_type": "Authors and a PhD student in explainable AI, trained with workshops and examples",
-          "agreement_type": "Cohen's κ",
-          "agreement_score": 0.523,
           "accessibility": "Free",
           "release_link": "https://github.com/ElfiaBv/EthiX",
-          "release_name": "PARENT",
-          "subset": 686
+          "release_name": "PARENT"
         }
       ]
     },
@@ -665,26 +444,9 @@
           "annotation_task": [
             "Maximal Argument Quality Assessment"
           ],
-          "annotator_type": "4 expert annotators, and an unspecified number of crowd annotators",
-          "agreement_type": "Krippendorff's α",
-          "agreement_score": {
-            "CQA Cogency": 0.42,
-            "CQA Effectiveness": 0.52,
-            "CQA Reasonableness": 0.52,
-            "CQA Overall": 0.53,
-            "Debates Cogency": 0.14,
-            "Debates Effectiveness": 0.11,
-            "Debates Reasonableness": 0.21,
-            "Debates Overall": 0.19,
-            "Reviews Cogency": 0.32,
-            "Reviews Effectiveness": 0.32,
-            "Reviews Reasonableness": 0.31,
-            "Reviews Overall": 0.33
-          },
           "accessibility": "Free",
           "release_link": "https://github.com/grammarly/gaqcorpus",
-          "release_name": "PARENT",
-          "subset": 5285
+          "release_name": "PARENT"
         }
       ]
     },
@@ -710,13 +472,9 @@
           "annotation_task": [
             "Maximal Argument Quality Assessment"
           ],
-          "annotator_type": "10 crowd annotators per argument",
-          "agreement_type": "Not reported",
-          "agreement_score": "Not reported",
           "accessibility": "Free",
           "release_link": "https://huggingface.co/datasets/ibm-research/argument_quality_ranking_30k",
-          "release_name": "PARENT",
-          "subset": 30497
+          "release_name": "PARENT"
         }
       ]
     },
@@ -745,16 +503,9 @@
             "Argument Component Type Classification",
             "Argument Summarization"
           ],
-          "annotator_type": "20 well-trained annotators",
-          "agreement_type": "Cohen's κ",
-          "agreement_score": {
-            "Claim confirmation": 0.39,
-            "Evidence confirmation": 0.4
-          },
           "accessibility": "Free",
           "release_link": "https://research.ibm.com/haifa/dept/vst/debating_data.shtml",
-          "release_name": "PARENT",
-          "subset": 586
+          "release_name": "PARENT"
         }
       ]
     },
@@ -781,13 +532,9 @@
             "Argument Component Type Classification",
             "Argument Summarization"
           ],
-          "annotator_type": "15 annotators involved across all stages",
-          "agreement_type": "Not reported",
-          "agreement_score": "Not reported",
           "accessibility": "Free",
           "release_link": "https://research.ibm.com/haifa/dept/vst/debating_data.shtml",
-          "release_name": "PARENT",
-          "subset": 547
+          "release_name": "PARENT"
         }
       ]
     },
@@ -812,13 +559,9 @@
             "Argument Component Segmentation",
             "Claim Extraction with Stance Classification"
           ],
-          "annotator_type": "At least 5 annotators labelled each claim",
-          "agreement_type": "Not reported",
-          "agreement_score": "Not reported",
           "accessibility": "Free",
           "release_link": "https://research.ibm.com/haifa/dept/vst/debating_data.shtml",
-          "release_name": "PARENT",
-          "subset": 2394
+          "release_name": "PARENT"
         }
       ]
     },
@@ -846,13 +589,9 @@
             "Claim Extraction with Stance Classification",
             "Argument Relation Identification"
           ],
-          "annotator_type": "Each sentence was labelled by 2 paid professional data annotators. A third professional annotator was also used in a confirmation phase to resolve disagreement.",
-          "agreement_type": "Cohen's κ",
-          "agreement_score": 0.44,
           "accessibility": "Free",
           "release_link": "https://github.com/LiyingCheng95/IAM",
-          "release_name": "PARENT",
-          "subset": 1010
+          "release_name": "PARENT"
         }
       ]
     },
@@ -877,16 +616,9 @@
           "annotation_task": [
             "Argument Summarization"
           ],
-          "annotator_type": "8 crowd annotators per argument, 1 expert for final evaluation",
-          "agreement_type": "Cohen's κ",
-          "agreement_score": {
-            "Crowd": 0.5,
-            "Expert": 0.82
-          },
           "accessibility": "Free",
           "release_link": "https://research.ibm.com/haifa/dept/vst/debating_data.shtml",
-          "release_name": "KPA shared task dataset",
-          "subset": 7000
+          "release_name": "KPA shared task dataset"
         }
       ]
     },
@@ -910,50 +642,13 @@
           "annotation_task": [
             "Argument Component Segmentation",
             "Argument Component Type Classification",
-            "Argument Relation Identification"
-          ],
-          "annotator_type": "5 graduate students with strong humanities backgrounds",
-          "agreement_type": "Krippendorff's α",
-          "agreement_score": {
-            "Android": 0.64,
-            "iPad": 0.73,
-            "Layoffs": 0.87,
-            "Twitter": 0.82
-          },
-          "accessibility": "Free",
-          "release_link": "https://salts.rutgers.edu/identifying-the-language-of-opposition-in-online-interactions/",
-          "release_name": "PARENT",
-          "subset": 404
-        },
-        {
-          "dataset_id": "language_of_opposition",
-          "annotation_task": [
+            "Argument Relation Identification",
             "Argument Relation Type Classification",
             "Claim Extraction with Stance Classification"
           ],
-          "annotator_type": "5 graduate students with strong humanities backgrounds",
-          "agreement_type": "Fleiss' κ",
-          "agreement_score": [
-            0.45,
-            0.55
-          ],
           "accessibility": "Free",
           "release_link": "https://salts.rutgers.edu/identifying-the-language-of-opposition-in-online-interactions/",
-          "release_name": "PARENT",
-          "subset": 404
-        },
-        {
-          "dataset_id": "language_of_opposition",
-          "annotation_task": [
-            "Claim Extraction with Stance Classification"
-          ],
-          "annotator_type": "5 graduate students with strong humanities background",
-          "agreement_type": "Not reported",
-          "agreement_score": "Not reported",
-          "accessibility": "Free",
-          "release_link": "https://salts.rutgers.edu/identifying-the-language-of-opposition-in-online-interactions/",
-          "release_name": "PARENT",
-          "subset": 404
+          "release_name": "PARENT"
         }
       ]
     },
@@ -977,31 +672,14 @@
       "open_alex_id": "https://openalex.org/W4385567117",
       "annotations": [
         {
-          "dataset_id": "logic",
-          "annotation_task": [
-            "None"
-          ],
-          "annotator_type": "Unannotated",
-          "agreement_type": "None",
-          "agreement_score": "None",
-          "accessibility": "Free",
-          "release_link": "https://github.com/causalNLP/logical-fallacy",
-          "release_name": "PARENT",
-          "subset": 2449
-        },
-        {
           "dataset_id": "logic_climate",
           "annotation_task": [
             "Argument Component Segmentation",
             "Minimal Argument Quality Assessment"
           ],
-          "annotator_type": "2 expert trained annotators who are native English speakers",
-          "agreement_type": "Not reported",
-          "agreement_score": "Not reported",
           "accessibility": "Free",
           "release_link": "https://github.com/causalNLP/logical-fallacy",
-          "release_name": "PARENT",
-          "subset": 1079
+          "release_name": "PARENT"
         }
       ]
     },
@@ -1024,16 +702,9 @@
           "annotation_task": [
             "Argument Type Identification"
           ],
-          "annotator_type": "5 professional linguists trained in argumentation theory",
-          "agreement_type": "Cohen's κ",
-          "agreement_score": {
-            "English": 0.65,
-            "Spanish": 0.22
-          },
           "accessibility": "Free",
           "release_link": "https://zenodo.org/records/8364002",
-          "release_name": "PARENT",
-          "subset": 3810
+          "release_name": "PARENT"
         }
       ]
     },
@@ -1057,13 +728,9 @@
           "annotation_task": [
             "Claim Extraction with Stance Classification"
           ],
-          "annotator_type": "8 crowd workers per tweet",
-          "agreement_type": "Overall agreement",
-          "agreement_score": 0.8185,
           "accessibility": "Free",
           "release_link": "https://www.saifmohammad.com/WebPages/StanceDataset.htm",
-          "release_name": "PARENT",
-          "subset": 4870
+          "release_name": "PARENT"
         }
       ]
     },
@@ -1085,33 +752,11 @@
           "annotation_task": [
             "Argument Component Segmentation",
             "Argument Component Type Classification",
-            "Argument Relation Identification"
-          ],
-          "annotator_type": "2 master’s students with solid training in linguistic analysis",
-          "agreement_type": "Modified Sørensen-Dice coefficient, with a hyperparameter that is more permissive of span overlap",
-          "agreement_score": {
-            "Matching conclusions": 0.34,
-            "At least one matching premise": 0.12,
-            "All premises match": 0.03
-          },
-          "accessibility": "Unavailable",
-          "release_name": "PARENT",
-          "subset": 30
-        },
-        {
-          "dataset_id": "swedish_news",
-          "annotation_task": [
+            "Argument Relation Identification",
             "Argument Type Identification"
           ],
-          "annotator_type": "2 master’s students with solid training in linguistic analysis",
-          "agreement_type": "Modified Sørensen-Dice coefficient, with a hyperparameter that is more permissive of span overlap",
-          "agreement_score": {
-            "Within matching conclusion": 0.22,
-            "Within all arguments": 0.02
-          },
           "accessibility": "Unavailable",
-          "release_name": "PARENT",
-          "subset": 30
+          "release_name": "PARENT"
         }
       ]
     },
@@ -1132,13 +777,9 @@
           "annotation_task": [
             "Maximal Argument Quality Assessment"
           ],
-          "annotator_type": "All pairs were annotated by 5 crowd workers, in total 3900 workers participated",
-          "agreement_type": "Not reported",
-          "agreement_score": "Not reported",
           "accessibility": "Free",
           "release_link": "https://github.com/UKPLab/acl2016-convincing-arguments",
-          "release_name": "UKPConvArg1",
-          "subset": 16081
+          "release_name": "UKPConvArg1"
         }
       ]
     },
@@ -1159,13 +800,9 @@
           "annotation_task": [
             "Other"
           ],
-          "annotator_type": "All pairs were annotated by 5 crowd workers, in total 3900 workers participated",
-          "agreement_type": "Not reported",
-          "agreement_score": "Not reported",
           "accessibility": "Free",
           "release_link": "https://github.com/UKPLab/emnlp2016-empirical-convincingness",
-          "release_name": "UKPConvArg2",
-          "subset": 16081
+          "release_name": "UKPConvArg2"
         }
       ]
     },
@@ -1191,13 +828,9 @@
             "Argument Relation Type Classification",
             "Argument Type Identification"
           ],
-          "annotator_type": "4 unspecified annotators",
-          "agreement_type": "Cohen's κ",
-          "agreement_score": 0.61,
           "accessibility": "Free",
           "release_link": "https://corpora.aifdb.org/US2016",
-          "release_name": "PARENT",
-          "subset": 97999
+          "release_name": "PARENT"
         }
       ]
     },
@@ -1220,17 +853,9 @@
             "Argument Component Type Classification",
             "Argument Type Identification"
           ],
-          "annotator_type": "2 unspecified annotators",
-          "agreement_type": "Cohen's κ",
-          "agreement_score": {
-            "First/second-order arguments": 0.658,
-            "Predicate/subject arguments": 0.851,
-            "Fact/value/policy": 0.778
-          },
           "accessibility": "Free",
           "release_link": "https://corpora.aifdb.org/US2016G1tvWAGEMANS",
-          "release_name": "US2016G1tvWAGEMANS",
-          "subset": "See description"
+          "release_name": "US2016G1tvWAGEMANS"
         }
       ]
     },
@@ -1250,28 +875,12 @@
         {
           "dataset_id": "us_elec_deb_60_to_16",
           "annotation_task": [
-            "Argument Component Segmentation"
-          ],
-          "annotator_type": "3 annotators, 2 expert annotators were also used in a reconciliation phase",
-          "agreement_type": "Fleiss' κ",
-          "agreement_score": 0.57,
-          "accessibility": "Free",
-          "release_link": "https://github.com/ElecDeb60To16/Dataset",
-          "release_name": "PARENT",
-          "subset": 39
-        },
-        {
-          "dataset_id": "us_elec_deb_60_to_16",
-          "annotation_task": [
+            "Argument Component Segmentation",
             "Argument Component Type Classification"
           ],
-          "annotator_type": "3 annotators, 2 expert annotators were also used in a reconciliation phase",
-          "agreement_type": "Fleiss' κ",
-          "agreement_score": 0.4,
           "accessibility": "Free",
           "release_link": "https://github.com/ElecDeb60To16/Dataset",
-          "release_name": "PARENT",
-          "subset": 39
+          "release_name": "PARENT"
         }
       ]
     },
@@ -1295,18 +904,9 @@
           "annotation_task": [
             "Minimal Argument Quality Assessment"
           ],
-          "annotator_type": "3 annotators with a background in computational linguistics",
-          "agreement_type": "Krippendorff's α",
-          "agreement_score": {
-            "Ad Hominem": 0.5315,
-            "Appeal to Authority": 0.5806,
-            "Appeal to Emotion": 0.4604,
-            "Slogans": 0.5995
-          },
           "accessibility": "Free",
           "release_link": "https://github.com/pierpaologoffredo/IJCAI2022",
-          "release_name": "USElecDeb60To16-fallacy",
-          "subset": 31
+          "release_name": "USElecDeb60To16-fallacy"
         }
       ]
     },
@@ -1328,13 +928,9 @@
             "Argument Component Segmentation",
             "Argument Component Type Classification"
           ],
-          "annotator_type": "All documents were annotated by 3 independent annotators who participated in two training sessions",
-          "agreement_type": "Krippendorff's α",
-          "agreement_score": 0.48,
           "accessibility": "Free",
           "release_link": "https://tudatalib.ulb.tu-darmstadt.de/items/d4a7ac0c-e7a8-466a-855a-917e42a24342",
-          "release_name": "PARENT",
-          "subset": 5444
+          "release_name": "PARENT"
         }
       ]
     },
@@ -1357,23 +953,9 @@
           "annotation_task": [
             "Argument Component Type Classification"
           ],
-          "annotator_type": "4 crowd annotators from upwork.com",
-          "agreement_type": "Fleiss' κ",
-          "agreement_score": {
-            "Common ground": 0.114,
-            "Assumption": 0.613,
-            "Anecdote": 0.399,
-            "Testimony": 0.591,
-            "Statistics": 0.582,
-            "Other": 0.152,
-            "No unit": 0.365,
-            "Continued": 0.684,
-            "Overall": 0.56
-          },
           "accessibility": "Free",
           "release_link": "https://webis.de/data/webis-editorials-16.html",
-          "release_name": "PARENT",
-          "subset": 300
+          "release_name": "PARENT"
         }
       ]
     },
@@ -1395,12 +977,8 @@
           "annotation_task": [
             "Argument Type Identification"
           ],
-          "annotator_type": "2 student annotators (one graduate and one undergraduate)",
-          "agreement_type": "Cohen's κ",
-          "agreement_score": 0.48,
           "accessibility": "Unavailable",
-          "release_name": "PARENT",
-          "subset": 741
+          "release_name": "PARENT"
         }
       ]
     }

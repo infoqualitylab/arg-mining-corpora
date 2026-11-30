@@ -30,10 +30,6 @@ const pap: Papers = paps;
 
 export interface AnnotationEntry {
   annotation_tasks: string[];
-  subset: number;
-  agreement_type?: string;
-  agreement?: any;
-  annotator_type?: string;
   paper_name: string;
   authors: string;
   year: number;
@@ -47,7 +43,6 @@ export interface ReleaseRow {
   dataset_id: string;
   dataset_name: string;
   dataset_description: string[];
-  release_size: number;
   dataset_document_type: string;
   dataset_document_count: number;
   dataset_language: string;
@@ -137,8 +132,6 @@ function App() {
             dataset_language: dataset.language.join(", "),
             dataset_genre: dataset.genre,
             release_link: annotation.release_link,
-            release_size:
-              typeof annotation.subset === "number" ? annotation.subset : 0,
             release_name: releaseName,
             accessibility: annotation.accessibility,
             annotation_entries: [],
@@ -150,10 +143,6 @@ function App() {
 
         const entry: AnnotationEntry = {
           annotation_tasks: annotation.annotation_task,
-          subset: typeof annotation.subset === "number" ? annotation.subset : 0,
-          agreement_type: annotation.agreement_type,
-          agreement: annotation.agreement_score,
-          annotator_type: annotation.annotator_type,
           paper_name: paper.paper_title,
           authors: paper.authors.join(", "),
           year: paper.year,
@@ -164,7 +153,6 @@ function App() {
 
         rel.annotation_entries.push(entry);
         rel.all_tasks.push(...annotation.annotation_task);
-        rel.release_size = Math.max(rel.release_size, entry.subset);
       }
     }
 
